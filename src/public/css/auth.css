@@ -1,0 +1,100 @@
+/* public/css/auth.css */
+
+/* 全体設定 */
+body {
+    background-color: #f2eee9;
+    color: #8b7969;
+    font-family: 'Times New Roman', "MS PMincho", serif;
+    margin: 0;
+}
+
+/* ヘッダー */
+.header {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 50px;
+    position: relative;
+    border-bottom: 1px solid #e0dfde;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 2px;
+    font-weight: normal;
+}
+
+.nav-btn {
+    position: absolute;
+    right: 50px;
+    background: none;
+    border: 1px solid #e0dfde;
+    padding: 5px 20px;
+    color: #bbab9b;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+/* 中央の白いボックス */
+.container {
+    width: 500px;
+    margin: 80px auto;
+    background: #fff;
+    padding: 60px 80px;
+    box-sizing: border-box;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: normal;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+/* 入力エリア */
+.form-group {
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #f4f4f4;
+    color: #333;
+    box-sizing: border-box;
+}
+
+/* ボタン */
+.submit-btn {
+    display: block;
+    margin: 40px auto 0;
+    width: 100px;
+    padding: 10px;
+    background-color: #8b7969;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 2px;
+}
+
+.submit-btn:hover {
+    opacity: 0.8;
+}
+
+.error-message {
+    color: #ff4d4d;
+    font-size: 12px;
+    margin-top: 5px;
+}

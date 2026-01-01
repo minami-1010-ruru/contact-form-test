@@ -1,0 +1,134 @@
+/* 全体のフォント設定 */
+body {
+    background-color: #fff;
+    font-family: 'Times New Roman', "MS PMincho", serif;
+    color: #8B7969;
+}
+
+/* ヘッダー：背景は白、中央揃え */
+.header {
+    background: #fff;
+    border-bottom: 1px solid #E0DFDE;
+}
+
+.header__inner {
+    margin: 0 auto;
+    padding: 40px 15px;
+    max-width: 1230px;
+    text-align: center;
+}
+
+.header__logo {
+    color: #8B7969;
+    text-decoration: none;
+    font-size: 32px;
+    letter-spacing: 2px;
+    font-weight: normal;
+}
+
+/* コンテンツエリア */
+.contact-form__content {
+    margin: 0 auto;
+    padding: 60px 15px;
+    max-width: 900px;
+    /* フォームの幅を少し絞る */
+}
+
+.contact-form__heading h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 50px;
+    color: #8B7969;
+}
+
+/* フォームの各行：ラベル200px、入力欄600px程度のイメージ */
+.form__group {
+    display: flex;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.form__group-title {
+    width: 250px;
+    /* 左側のタイトル幅を固定 */
+    padding-top: 10px;
+}
+
+.form__label--item {
+    font-size: 16px;
+    color: #8B7969;
+}
+
+.form__label--required {
+    color: #D89F9F;
+    /* 必須（※）の色は画像に合わせて赤茶系に */
+    margin-left: 5px;
+    background: none;
+    /* 背景は不要 */
+}
+
+.form__group-content {
+    flex: 1;
+    /* 残りの幅をすべて使う */
+}
+
+/* 入力欄のスタイル：枠線を消してグレーの背景にするのがコツ */
+.form__input--text input,
+.form__input--select select,
+.form__input--textarea textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #F4F4F4;
+    /* 薄いグレー */
+    border-radius: 2px;
+    color: #333;
+    box-sizing: border-box;
+}
+
+/* お名前や電話番号の横並び調整 */
+.flex-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.flex-group input {
+    flex: 1;
+}
+
+/* ラジオボタン（性別） */
+.form__input--radio {
+    padding-top: 10px;
+}
+
+.form__input--radio label {
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+/* ボタン：ブラウンで角を丸くしない */
+.form__button-submit {
+    display: block;
+    margin: 40px auto 0;
+    width: 180px;
+    height: 50px;
+    border: none;
+    background: #8B7969;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form__button-submit:hover {
+    opacity: 0.8;
+}
+
+/* エラーメッセージ */
+.form__error {
+    font-size: 14px;
+    color: #ff0000;
+    margin-top: 5px;
+    min-height: 20px;
+}

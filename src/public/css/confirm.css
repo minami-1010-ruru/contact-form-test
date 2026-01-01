@@ -1,0 +1,119 @@
+/* 全体設定 */
+body {
+    background-color: #fff;
+    font-family: 'Times New Roman', "MS PMincho", serif;
+    /* 高級感を出すためにセリフ体（明朝体）を推奨 */
+    color: #8B7969;
+    /* テキスト全体をブラウンに */
+}
+
+.header {
+    background: #fff;
+    /* 背景は白 */
+    border-bottom: 1px solid #E0DFDE;
+}
+
+.header__inner {
+    margin: 0 auto;
+    padding: 30px 15px;
+    max-width: 1230px;
+}
+
+.header__logo {
+    display: block;
+    text-align: center;
+    color: #8B7969;
+    /* ロゴをブラウンに */
+    text-decoration: none;
+    font-size: 32px;
+    letter-spacing: 2px;
+    /* 文字の間隔を少し広げる */
+}
+
+.confirm__content {
+    margin: 0 auto;
+    padding: 50px 15px;
+    max-width: 900px;
+    /* テーブルを中央に寄せ、幅を調整 */
+}
+
+.confirm__heading {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.confirm__heading h2 {
+    font-size: 28px;
+    color: #8B7969;
+}
+
+/* 確認テーブルのデザイン調整 */
+.confirm-table {
+    border: none;
+    /* 外枠を消す */
+}
+
+.confirm-table__inner {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.confirm-table__header {
+    padding: 20px 30px;
+    width: 30%;
+    /* ラベル部分を少し広く */
+    background-color: #B2A191;
+    /* 画像のようなベージュ */
+    color: #fff;
+    /* 文字は白 */
+    font-weight: normal;
+    text-align: left;
+    border-bottom: 1px solid #fff;
+    /* 行の境界線を白に */
+}
+
+.confirm-table__text {
+    padding: 20px 30px;
+    border-bottom: 1px solid #E0DFDE;
+    /* データの境界線は薄いグレー */
+    background-color: #fff;
+    color: #333;
+}
+
+/* ボタンのデザイン */
+.form__button {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* 送信と修正の間の余白 */
+}
+
+.form__button-submit {
+    width: 180px;
+    height: 50px;
+    border: none;
+    border-radius: 0;
+    /* 角を丸くしない */
+    background: #8B7969;
+    /* ボタンをブラウンに */
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.form__button-submit:hover {
+    opacity: 0.8;
+}
+
+.form__button-back {
+    background: transparent;
+    border: none;
+    color: #8B7969;
+    text-decoration: underline;
+    /* 修正ボタンをアンダーライン付きのリンク風に */
+    cursor: pointer;
+    font-size: 14px;
+}

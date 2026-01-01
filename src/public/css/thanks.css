@@ -1,0 +1,60 @@
+/* 全体設定 */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    font-family: 'Times New Roman', "MS PMincho", serif;
+    overflow: hidden;
+    /* 背景文字がはみ出してもスクロールさせない */
+}
+
+.thanks__content {
+    position: relative;
+    /* 背景文字の基準点にする */
+    text-align: center;
+    width: 100%;
+    max-width: 1230px;
+}
+
+/* 背景の巨大な "Thank you" 文字 */
+.thanks__content::before {
+    content: "Thank you";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 180px;
+    /* 画面に合わせて調整 */
+    color: #F4F4F4;
+    /* 非常に薄いグレー */
+    font-weight: bold;
+    z-index: -1;
+    /* テキストの後ろに配置 */
+    white-space: nowrap;
+}
+
+.thanks__heading h2 {
+    font-size: 20px;
+    color: #8B7969;
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+/* HOMEボタンのデザイン */
+.thanks__button-link {
+    display: inline-block;
+    padding: 15px 50px;
+    background-color: #8B7969;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.thanks__button-link:hover {
+    opacity: 0.8;
+}

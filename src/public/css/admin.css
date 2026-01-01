@@ -1,0 +1,245 @@
+/* public/css/admin.css */
+
+/* 全体設定 */
+body {
+    background-color: #fff;
+    font-family: 'Times New Roman', "MS PMincho", serif;
+    color: #8B7969;
+    margin: 0;
+}
+
+/* ヘッダー */
+.header {
+    background: #fff;
+    border-bottom: 1px solid #E0DFDE;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.header h1 {
+    margin: 0;
+    color: #8B7969;
+    font-size: 32px;
+    letter-spacing: 2px;
+    font-family: 'Times New Roman', serif;
+}
+.header-right {
+    position: absolute;
+    right: 40px;
+}
+
+.logout-btn {
+    background-color: #F4F4F4;
+    color: #8B7969;
+    border: 1px solid #E0DFDE;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+/* コンテンツエリア */
+.content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 15px;
+}
+
+.content h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+/* 検索フォーム */
+.search-form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.search-form input,
+.search-form select {
+    padding: 10px;
+    border: 1px solid #E0DFDE;
+    background-color: #F4F4F4;
+    color: #8B7969;
+    border-radius: 2px;
+}
+
+.search-form button[type="submit"] {
+    background-color: #8B7969;
+    color: #fff;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+}
+
+.reset-btn {
+    background-color: #D3C1B1;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 2px;
+}
+
+/* ツール（エクスポート・ページネーション） */
+.admin-tools {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.export-btn {
+    background-color: #F4F4F4;
+    border: 1px solid #E0DFDE;
+    padding: 8px 20px;
+    color: #8B7969;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* テーブル */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.admin-table th {
+    background-color: #8B7969;
+    color: #fff;
+    padding: 15px;
+    text-align: left;
+    font-weight: normal;
+}
+
+.admin-table td {
+    padding: 15px;
+    border-bottom: 1px solid #E0DFDE;
+    color: #333;
+}
+
+.detail-btn {
+    border: 1px solid #E0DFDE;
+    background: #fff;
+    color: #BBAB9B;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+/* モーダル */
+.modal-layer {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-layer.is-open {
+    display: flex;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 40px;
+    width: 550px;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: 1px solid #E0DFDE;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    color: #8B7969;
+}
+
+.modal-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.modal-table th {
+    width: 35%;
+    text-align: left;
+    padding: 12px 0;
+    color: #8B7969;
+    font-weight: bold;
+}
+
+.modal-table td {
+    padding: 12px 0;
+    color: #333;
+}
+
+.delete-btn {
+    background-color: #C04B2F;
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+/* ページネーション全体の枠組み */
+.pagination ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 4px;
+    overflow: hidden;
+    /* 角を丸くして枠線を繋げる */
+}
+
+/* 各ボタンの共通設定 */
+.pagination li a,
+.pagination li span {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #E0DFDE;
+    background-color: #fff;
+    color: #8B7969;
+    text-decoration: none;
+    margin-left: -1px;
+    /* 枠線が重なって太くなるのを防ぐ */
+}
+
+/* 現在のページ（茶色の背景） */
+.pagination li.active span {
+    background-color: #8B7969;
+    /* 画像のような茶色 */
+    color: #fff;
+    border-color: #8B7969;
+}
+
+/* ホバーした時（マウスを乗せた時）の少し明るい色 */
+.pagination li a:hover {
+    background-color: #f8f8f8;
+}
+
+/* 矢印アイコンなどが巨大化しないための設定 */
+.pagination svg {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+}
